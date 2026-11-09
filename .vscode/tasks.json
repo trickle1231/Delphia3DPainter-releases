@@ -3,6 +3,7 @@
   "tasks": [
     {
       "label": "Wiki: Preview",
+      "hide": true,
       "type": "process",
       "command": "python",
       "args": ["-m", "mkdocs", "serve", "--dev-addr", "127.0.0.1:18080"],

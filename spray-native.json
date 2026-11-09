@@ -1,0 +1,635 @@
+{
+    "passed": false,
+    "results": [
+        {
+            "imageHash": "6bef49b3b0173afc1349c1d55176813a465147b6ddee960c8872c19e36f120b1",
+            "ms": 1.0279,
+            "projectionDabs": 1,
+            "repeat": 0,
+            "retry": false,
+            "scenario": 0,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "32c1b46116c20e838ace3f2dc1a2a55241c8d9bd1fe231c065c5cd22cb0b86af",
+            "ms": 0.429,
+            "projectionDabs": 1,
+            "repeat": 1,
+            "retry": false,
+            "scenario": 0,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "6bef49b3b0173afc1349c1d55176813a465147b6ddee960c8872c19e36f120b1",
+            "ms": 0.3187,
+            "projectionDabs": 1,
+            "repeat": 2,
+            "retry": false,
+            "scenario": 0,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "629ba43f8df5fd214610dbd4080f15c6f0d5997a48f1d230bdd78eb176097122",
+            "ms": 1.1607,
+            "projectionDabs": 1,
+            "repeat": 0,
+            "retry": false,
+            "scenario": 1,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "c82090198709e491dc932248f588d6262ef6c0c48fd5a1a7fc9dfb7c03c14cb5",
+            "ms": 0.273,
+            "projectionDabs": 1,
+            "repeat": 1,
+            "retry": false,
+            "scenario": 1,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "629ba43f8df5fd214610dbd4080f15c6f0d5997a48f1d230bdd78eb176097122",
+            "ms": 0.3928,
+            "projectionDabs": 1,
+            "repeat": 2,
+            "retry": false,
+            "scenario": 1,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "4c5819d394956fad20c1b420c61bec60d49e84495e251c8b5874e6aeca5eb97e",
+            "ms": 1.1512,
+            "projectionDabs": 1,
+            "repeat": 0,
+            "retry": false,
+            "scenario": 2,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "7054f9c6635b8f6cbef92296d8df68f2cd660f3c5edae18d91f5c705974c591a",
+            "ms": 0.3273,
+            "projectionDabs": 1,
+            "repeat": 1,
+            "retry": false,
+            "scenario": 2,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "4c5819d394956fad20c1b420c61bec60d49e84495e251c8b5874e6aeca5eb97e",
+            "ms": 0.3084,
+            "projectionDabs": 1,
+            "repeat": 2,
+            "retry": false,
+            "scenario": 2,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "5cd9ac820cc2243dd49aec1caf90c77393522aa5daa1682d7fb162681fc42320",
+            "ms": 1.1404,
+            "projectionDabs": 1,
+            "repeat": 0,
+            "retry": false,
+            "scenario": 3,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "07f8ff74b892477bf5bb143c098eacb79e1b64dcd3180635d7f7d86e2c9f71c4",
+            "ms": 0.2766,
+            "projectionDabs": 1,
+            "repeat": 1,
+            "retry": false,
+            "scenario": 3,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "5cd9ac820cc2243dd49aec1caf90c77393522aa5daa1682d7fb162681fc42320",
+            "ms": 0.2641,
+            "projectionDabs": 1,
+            "repeat": 2,
+            "retry": false,
+            "scenario": 3,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+            "ms": 1.0767,
+            "projectionDabs": 1,
+            "repeat": 0,
+            "retry": false,
+            "scenario": 4,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+            "ms": 0.2707,
+            "projectionDabs": 1,
+            "repeat": 1,
+            "retry": false,
+            "scenario": 4,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+            "ms": 0.312,
+            "projectionDabs": 1,
+            "repeat": 2,
+            "retry": false,
+            "scenario": 4,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "43056b2ec33b11a9579dd607479c447fa4cf5e89d91b2de194fe0950091a590d",
+            "ms": 1.0895,
+            "projectionDabs": 1,
+            "repeat": 0,
+            "retry": false,
+            "scenario": 5,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "98a17840ee94b3a1351b0adc9ab4b3abb9953a2c64a05ab3120ce3c143449b25",
+            "ms": 0.2682,
+            "projectionDabs": 1,
+            "repeat": 1,
+            "retry": false,
+            "scenario": 5,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "43056b2ec33b11a9579dd607479c447fa4cf5e89d91b2de194fe0950091a590d",
+            "ms": 0.2646,
+            "projectionDabs": 1,
+            "repeat": 2,
+            "retry": false,
+            "scenario": 5,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "e8f46042dc7e70eb8a4f9f35091bf1ecb643ad7da27703066600c888df0dc90b",
+            "ms": 1.1349,
+            "projectionDabs": 1,
+            "repeat": 0,
+            "retry": false,
+            "scenario": 6,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "0f10785024c5a0d0e1f5558e459c8f44b9b1669a0b46e1daaa34959e4ad1c4a2",
+            "ms": 0.2768,
+            "projectionDabs": 1,
+            "repeat": 1,
+            "retry": false,
+            "scenario": 6,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "e8f46042dc7e70eb8a4f9f35091bf1ecb643ad7da27703066600c888df0dc90b",
+            "ms": 0.5012,
+            "projectionDabs": 1,
+            "repeat": 2,
+            "retry": false,
+            "scenario": 6,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "6bef49b3b0173afc1349c1d55176813a465147b6ddee960c8872c19e36f120b1",
+            "ms": 1.1876,
+            "projectionDabs": 1,
+            "repeat": 0,
+            "retry": false,
+            "scenario": 0,
+            "software": true,
+            "valid": true
+        },
+        {
+            "imageHash": "32c1b46116c20e838ace3f2dc1a2a55241c8d9bd1fe231c065c5cd22cb0b86af",
+            "ms": 0.328,
+            "projectionDabs": 1,
+            "repeat": 1,
+            "retry": false,
+            "scenario": 0,
+            "software": true,
+            "valid": true
+        },
+        {
+            "imageHash": "6bef49b3b0173afc1349c1d55176813a465147b6ddee960c8872c19e36f120b1",
+            "ms": 0.5782,
+            "projectionDabs": 1,
+            "repeat": 2,
+            "retry": false,
+            "scenario": 0,
+            "software": true,
+            "valid": true
+        },
+        {
+            "imageHash": "629ba43f8df5fd214610dbd4080f15c6f0d5997a48f1d230bdd78eb176097122",
+            "ms": 1.0517,
+            "projectionDabs": 1,
+            "repeat": 0,
+            "retry": false,
+            "scenario": 1,
+            "software": true,
+            "valid": true
+        },
+        {
+            "imageHash": "c82090198709e491dc932248f588d6262ef6c0c48fd5a1a7fc9dfb7c03c14cb5",
+            "ms": 0.2898,
+            "projectionDabs": 1,
+            "repeat": 1,
+            "retry": false,
+            "scenario": 1,
+            "software": true,
+            "valid": true
+        },
+        {
+            "imageHash": "629ba43f8df5fd214610dbd4080f15c6f0d5997a48f1d230bdd78eb176097122",
+            "ms": 0.2746,
+            "projectionDabs": 1,
+            "repeat": 2,
+            "retry": false,
+            "scenario": 1,
+            "software": true,
+            "valid": true
+        },
+        {
+            "imageHash": "4c5819d394956fad20c1b420c61bec60d49e84495e251c8b5874e6aeca5eb97e",
+            "ms": 1.0487,
+            "projectionDabs": 1,
+            "repeat": 0,
+            "retry": false,
+            "scenario": 2,
+            "software": true,
+            "valid": true
+        },
+        {
+            "imageHash": "7054f9c6635b8f6cbef92296d8df68f2cd660f3c5edae18d91f5c705974c591a",
+            "ms": 0.2918,
+            "projectionDabs": 1,
+            "repeat": 1,
+            "retry": false,
+            "scenario": 2,
+            "software": true,
+            "valid": true
+        },
+        {
+            "imageHash": "4c5819d394956fad20c1b420c61bec60d49e84495e251c8b5874e6aeca5eb97e",
+            "ms": 0.3061,
+            "projectionDabs": 1,
+            "repeat": 2,
+            "retry": false,
+            "scenario": 2,
+            "software": true,
+            "valid": true
+        },
+        {
+            "imageHash": "6bef49b3b0173afc1349c1d55176813a465147b6ddee960c8872c19e36f120b1",
+            "ms": 1.2419,
+            "projectionDabs": 1,
+            "repeat": 0,
+            "retry": true,
+            "scenario": 0,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "32c1b46116c20e838ace3f2dc1a2a55241c8d9bd1fe231c065c5cd22cb0b86af",
+            "ms": 1.1342,
+            "projectionDabs": 1,
+            "repeat": 1,
+            "retry": true,
+            "scenario": 0,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "6bef49b3b0173afc1349c1d55176813a465147b6ddee960c8872c19e36f120b1",
+            "ms": 0.7945,
+            "projectionDabs": 1,
+            "repeat": 2,
+            "retry": true,
+            "scenario": 0,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "629ba43f8df5fd214610dbd4080f15c6f0d5997a48f1d230bdd78eb176097122",
+            "ms": 1.5504,
+            "projectionDabs": 1,
+            "repeat": 0,
+            "retry": true,
+            "scenario": 1,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "c82090198709e491dc932248f588d6262ef6c0c48fd5a1a7fc9dfb7c03c14cb5",
+            "ms": 1.6126,
+            "projectionDabs": 1,
+            "repeat": 1,
+            "retry": true,
+            "scenario": 1,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "629ba43f8df5fd214610dbd4080f15c6f0d5997a48f1d230bdd78eb176097122",
+            "ms": 0.8027,
+            "projectionDabs": 1,
+            "repeat": 2,
+            "retry": true,
+            "scenario": 1,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "4c5819d394956fad20c1b420c61bec60d49e84495e251c8b5874e6aeca5eb97e",
+            "ms": 1.3043,
+            "projectionDabs": 1,
+            "repeat": 0,
+            "retry": true,
+            "scenario": 2,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "7054f9c6635b8f6cbef92296d8df68f2cd660f3c5edae18d91f5c705974c591a",
+            "ms": 1.1216,
+            "projectionDabs": 1,
+            "repeat": 1,
+            "retry": true,
+            "scenario": 2,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "4c5819d394956fad20c1b420c61bec60d49e84495e251c8b5874e6aeca5eb97e",
+            "ms": 0.7484,
+            "projectionDabs": 1,
+            "repeat": 2,
+            "retry": true,
+            "scenario": 2,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+            "ms": 1.0652,
+            "projectionDabs": 1,
+            "repeat": 0,
+            "retry": false,
+            "scenario": 7,
+            "software": true,
+            "valid": false
+        },
+        {
+            "imageHash": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+            "ms": 1.1274,
+            "projectionDabs": 1,
+            "repeat": 1,
+            "retry": false,
+            "scenario": 7,
+            "software": true,
+            "valid": false
+        },
+        {
+            "imageHash": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+            "ms": 0.268,
+            "projectionDabs": 1,
+            "repeat": 2,
+            "retry": false,
+            "scenario": 7,
+            "software": true,
+            "valid": false
+        },
+        {
+            "imageHash": "6c6a792e2c59bff547860fab1f47b09e3a6cc05ff5e5406243cf083d515c9910",
+            "ms": 2.5796,
+            "projectionDabs": 1,
+            "repeat": 0,
+            "retry": false,
+            "scenario": 8,
+            "software": true,
+            "valid": true
+        },
+        {
+            "imageHash": "adffb124599a4b12324f1086214c00b3fcf83958472d32b4cdf6ef9fe87850b5",
+            "ms": 0.3838,
+            "projectionDabs": 1,
+            "repeat": 1,
+            "retry": false,
+            "scenario": 8,
+            "software": true,
+            "valid": true
+        },
+        {
+            "imageHash": "6c6a792e2c59bff547860fab1f47b09e3a6cc05ff5e5406243cf083d515c9910",
+            "ms": 0.3888,
+            "projectionDabs": 1,
+            "repeat": 2,
+            "retry": false,
+            "scenario": 8,
+            "software": true,
+            "valid": true
+        },
+        {
+            "imageHash": "106804278eb4385ac712bcf3f8677013f8d09b4bf3ded042d8d7747bf281df45",
+            "ms": 1.4839,
+            "projectionDabs": 1,
+            "repeat": 0,
+            "retry": false,
+            "scenario": 9,
+            "software": true,
+            "valid": true
+        },
+        {
+            "imageHash": "832a1cd7d6b7db4cfad0cebe9e503747415187ceda19c4b50024fbb5e20b13cf",
+            "ms": 0.3398,
+            "projectionDabs": 1,
+            "repeat": 1,
+            "retry": false,
+            "scenario": 9,
+            "software": true,
+            "valid": true
+        },
+        {
+            "imageHash": "106804278eb4385ac712bcf3f8677013f8d09b4bf3ded042d8d7747bf281df45",
+            "ms": 0.3322,
+            "projectionDabs": 1,
+            "repeat": 2,
+            "retry": false,
+            "scenario": 9,
+            "software": true,
+            "valid": true
+        },
+        {
+            "imageHash": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+            "ms": 1.1251,
+            "projectionDabs": 1,
+            "repeat": 0,
+            "retry": false,
+            "scenario": 7,
+            "software": false,
+            "valid": false
+        },
+        {
+            "imageHash": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+            "ms": 0.2754,
+            "projectionDabs": 1,
+            "repeat": 1,
+            "retry": false,
+            "scenario": 7,
+            "software": false,
+            "valid": false
+        },
+        {
+            "imageHash": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+            "ms": 0.4702,
+            "projectionDabs": 1,
+            "repeat": 2,
+            "retry": false,
+            "scenario": 7,
+            "software": false,
+            "valid": false
+        },
+        {
+            "imageHash": "6c6a792e2c59bff547860fab1f47b09e3a6cc05ff5e5406243cf083d515c9910",
+            "ms": 1.114,
+            "projectionDabs": 1,
+            "repeat": 0,
+            "retry": false,
+            "scenario": 8,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "adffb124599a4b12324f1086214c00b3fcf83958472d32b4cdf6ef9fe87850b5",
+            "ms": 0.2657,
+            "projectionDabs": 1,
+            "repeat": 1,
+            "retry": false,
+            "scenario": 8,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "6c6a792e2c59bff547860fab1f47b09e3a6cc05ff5e5406243cf083d515c9910",
+            "ms": 0.2657,
+            "projectionDabs": 1,
+            "repeat": 2,
+            "retry": false,
+            "scenario": 8,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "50cf6f6443ec0cb7dc05d11b184aa54ba05b6f777aa38ead0f609b4e6f5c0f28",
+            "ms": 1.244,
+            "projectionDabs": 1,
+            "repeat": 0,
+            "retry": false,
+            "scenario": 9,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "a2aac6edc61f38ac266ad113f23a892b22a11cc06aae30b6db84416f29188455",
+            "ms": 0.2736,
+            "projectionDabs": 1,
+            "repeat": 1,
+            "retry": false,
+            "scenario": 9,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "50cf6f6443ec0cb7dc05d11b184aa54ba05b6f777aa38ead0f609b4e6f5c0f28",
+            "ms": 0.2752,
+            "projectionDabs": 1,
+            "repeat": 2,
+            "retry": false,
+            "scenario": 9,
+            "software": false,
+            "valid": true
+        },
+        {
+            "imageHash": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+            "ms": 2.7031,
+            "projectionDabs": 1,
+            "repeat": 0,
+            "retry": false,
+            "scenario": 10,
+            "software": false,
+            "valid": false
+        },
+        {
+            "imageHash": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+            "ms": 0.3471,
+            "projectionDabs": 1,
+            "repeat": 1,
+            "retry": false,
+            "scenario": 10,
+            "software": false,
+            "valid": false
+        },
+        {
+            "imageHash": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+            "ms": 1.5986,
+            "projectionDabs": 1,
+            "repeat": 2,
+            "retry": false,
+            "scenario": 10,
+            "software": false,
+            "valid": false
+        },
+        {
+            "imageHash": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+            "ms": 1.3465,
+            "projectionDabs": 1,
+            "repeat": 0,
+            "retry": false,
+            "scenario": 10,
+            "software": true,
+            "valid": false
+        },
+        {
+            "imageHash": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+            "ms": 0.7682,
+            "projectionDabs": 1,
+            "repeat": 1,
+            "retry": false,
+            "scenario": 10,
+            "software": true,
+            "valid": false
+        },
+        {
+            "imageHash": "de2f256064a0af797747c2b97505dc0b9f3df0de4f489eac731c23ae9ca9cc31",
+            "ms": 1.8719,
+            "projectionDabs": 1,
+            "repeat": 2,
+            "retry": false,
+            "scenario": 10,
+            "software": true,
+            "valid": false
+        }
+    ]
+}
