@@ -4,7 +4,7 @@ site_description: Delphia3DPainter 사용자 가이드
 
 theme:
   name: material
-  custom_dir: docs/overrides
+  custom_dir: overrides
   language: ko
   features:
     - navigation.tabs
